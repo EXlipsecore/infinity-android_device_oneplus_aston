@@ -106,3 +106,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23861/charging_thermal_config_default.txt \
     $(LOCAL_PATH)/configs/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23801/charging_thermal_config_default.txt \
     $(LOCAL_PATH)/configs/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23801/charging_hyper_mode_config.txt
+
+# Overlays & IR
+PRODUCT_PACKAGES += \
+    OPlusWifiResTarget \
+    AstonDolbyProfilesOverlay
+
+$(call inherit-product-if-exists, vendor/oneplus/ir/config.mk)
