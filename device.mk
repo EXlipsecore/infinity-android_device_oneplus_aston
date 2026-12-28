@@ -113,3 +113,6 @@ PRODUCT_PACKAGES += \
     AstonDolbyProfilesOverlay
 
 $(call inherit-product-if-exists, vendor/oneplus/ir/config.mk)
+# OPLUS Fusion Light Sensor
+$(call inherit-product-if-exists, vendor/oneplus/fusion/fusion-vendor.mk)
+
